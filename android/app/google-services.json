@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614922643696",
+    "project_id": "fir-demo-flutter-e1a68",
+    "storage_bucket": "fir-demo-flutter-e1a68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614922643696:android:1534ecc5e638a59f7a7a35",
+        "android_client_info": {
+          "package_name": "com.aditya.firebasedemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyY38c-kwuo2X7afZjxH3dFhxJVreKZEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
